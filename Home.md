@@ -175,7 +175,7 @@ restaurantes e suas respectivas catracas.
 remoção, validação de dados, associação
 com restaurantes e controle de acesso.
 
-### 3.6. Issue #15 — Notificação de Sorteio FastPass
+### 3.6. Notificação de Sorteio FastPass — Issue #15
 
 **História de usuário:**
 
