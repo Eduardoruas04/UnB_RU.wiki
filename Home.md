@@ -17,7 +17,7 @@
 | :--- | :---: | :--- |
 | Eduardo de Brito Ruas | 222023535 | A definir |
 | Pablo Trajano Batista Silva | 202017020 | A definir |
-| Integrante 3 | A preencher | A definir |
+| Victor Rodrigues Malta | 222014124 | A definir |
 | Integrante 4 | A preencher | A definir |
 | Integrante 5 | A preencher | A definir |
 
