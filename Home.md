@@ -16,7 +16,7 @@
 | Nome | Matrícula | Responsabilidade |
 | :--- | :---: | :--- |
 | Eduardo de Brito Ruas | 222023535 | A definir |
-| Integrante 2 | A preencher | A definir |
+| Pablo Trajano Batista Silva | 202017020 | A definir |
 | Integrante 3 | A preencher | A definir |
 | Integrante 4 | A preencher | A definir |
 | Integrante 5 | A preencher | A definir |
