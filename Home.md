@@ -11,20 +11,20 @@ Integrante 3 | A preencher | A definir
 </body>
 </html># UnB RU — Wiki da Sprint 1
 
-**Projeto:** Sistema de Gerenciamento do Restaurante Universitário da UnB  
-**Sprint:** 1  
-**Prazo da primeira etapa:** 16/10/2026  
-**Repositório:** https://github.com/neatzzy/UnB_RU
+**Projeto:** Sistema de Gerenciamento do Restaurante Universitário da UnB
+**Sprint:** 1
+**Prazo da primeira etapa:** 16/10/2026
+**Repositório:** [https://github.com/neatzzy/UnB_RU](https://github.com/neatzzy/UnB_RU)
 
 ## 1. Integrantes e organização Scrum
 
-| Nome | Matrícula | Papel |
-|---|---|---|
-| Eduardo de Brito Ruas | 222023535 | A definir |
-| Integrante 2 | A preencher | A definir |
-| Integrante 3 | A preencher | A definir |
+| Nome                  | Matrícula   | Papel     |
+| --------------------- | ----------- | --------- |
+| Eduardo de Brito Ruas | 222023535   | A definir |
+| Integrante 2          | A preencher | A definir |
+| Integrante 3          | A preencher | A definir |
 
-**Scrum Master:** A definir  
+**Scrum Master:** A definir
 **Product Owner:** A definir
 
 ## 2. Objetivo da Sprint 1
@@ -115,21 +115,21 @@ Permitir que o administrador configure turnos e intervalos de horário para a di
 
 ## 4. Distribuição das responsabilidades
 
-| Issue | Responsável | Story Points |
-|---|---|---|
-| #1 | A definir | A estimar |
-| #2 | A definir | A estimar |
-| #3 | A definir | A estimar |
-| #4 | A definir | A estimar |
-| #5 | A definir | A estimar |
-| #6 | A definir | A estimar |
-| #7 | A definir | A estimar |
-| #8 | A definir | A estimar |
-| #9 | A definir | A estimar |
-| #10 | A definir | A estimar |
-| #11 | A definir | A estimar |
-| #12 | A definir | A estimar |
-| #14–#17 (bônus) | A definir | A estimar |
+| Issue           | Responsável | Story Points |
+| --------------- | ----------- | ------------ |
+| #1              | A definir   | A estimar    |
+| #2              | A definir   | A estimar    |
+| #3              | A definir   | A estimar    |
+| #4              | A definir   | A estimar    |
+| #5              | A definir   | A estimar    |
+| #6              | A definir   | A estimar    |
+| #7              | A definir   | A estimar    |
+| #8              | A definir   | A estimar    |
+| #9              | A definir   | A estimar    |
+| #10             | A definir   | A estimar    |
+| #11             | A definir   | A estimar    |
+| #12             | A definir   | A estimar    |
+| #14–#17 (bônus) | A definir   | A estimar    |
 
 A equipe deverá indicar quais funcionalidades fazem parte do compromisso de desenvolvimento e quais permanecem no backlog.
 
