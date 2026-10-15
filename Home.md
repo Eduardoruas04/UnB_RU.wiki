@@ -85,7 +85,97 @@ e Cucumber.
 | #8 | Gestão de restaurantes e catracas | MVP |
 | #15 | Notificação de Sorteio FastPass | Bônus |
 
-### 3.2. Issue #15 — Notificação de Sorteio FastPass
+
+### 3.1. Cadastro de usuário — Issue #1
+
+Permitir que estudantes criem uma conta utilizando
+sua matrícula.
+
+**Regras especificadas nos cenários:**
+
+- Matrícula com 9 dígitos numéricos.
+- Matrícula única no sistema.
+- Nome obrigatório.
+- Senha com no mínimo 8 caracteres.
+- Rejeição de matrículas inválidas ou duplicadas.
+
+**Testes:** cadastro válido, matrícula inválida,
+matrícula duplicada e senha curta.
+
+### 3.2. Recarga de saldo — Issue #2
+
+Permitir que estudantes adicionem créditos
+por PIX ou cartão de crédito.
+
+**Regras especificadas nos cenários:**
+
+- Valor mínimo de R$ 5,00.
+- Valor máximo de R$ 200,00.
+- Aceitar PIX e cartão de crédito.
+- Não creditar pagamentos recusados ou expirados.
+- Atualizar o saldo após confirmação do pagamento.
+
+**Testes:** recargas válidas, valores inválidos,
+ausência de forma de pagamento, cartão recusado
+e PIX expirado.
+
+### 3.3. Autenticação do funcionário — Issue #4
+
+Permitir login seguro na aplicação de controle.
+
+**Regras especificadas nos cenários:**
+
+- Autenticação por matrícula funcional e senha.
+- Rejeição de credenciais inválidas.
+- Validação de campos obrigatórios.
+- Restrição de acesso sem autenticação.
+
+**Testes:** login válido, senha incorreta,
+matrícula inexistente, campos vazios e tentativa
+de acesso sem autenticação.
+
+### 3.4. Validação de entrada — Issue #6
+
+Permitir a entrada de estudantes mediante
+identificação, verificação do saldo e comunicação
+com a catraca.
+
+**Regras especificadas nos cenários:**
+
+- Verificar se o aluno está cadastrado.
+- Exigir saldo suficiente para a refeição.
+- Enviar comando de liberação à catraca.
+- Debitar somente após confirmação da passagem.
+- Não debitar quando a passagem não ocorrer.
+
+**Observação:** os testes utilizam R$ 5,00 como
+preço ilustrativo da refeição.
+
+**Testes:** entrada válida, saldo exatamente
+suficiente, saldo insuficiente, identificação
+desconhecida e ausência de passagem.
+
+### 3.5. Gestão de restaurantes e catracas — Issue #8
+
+Permitir ao administrador gerenciar os
+restaurantes e suas respectivas catracas.
+
+**Regras especificadas nos cenários:**
+
+- Cadastrar, editar e remover restaurantes.
+- Impedir nomes de restaurantes duplicados.
+- Cadastrar, editar e remover catracas.
+- Exigir vínculo entre catraca e restaurante.
+- Impedir identificadores de catracas duplicados.
+- Restringir a gestão a administradores.
+- Disponibilizar catracas cadastradas na
+  aplicação de controle.
+
+**Testes:** operações de cadastro, edição,
+remoção, validação de dados, associação
+com restaurantes e controle de acesso.
+
+### 3.6. Issue #15 — Notificação de Sorteio FastPass
 
 **História de usuário:**
 
