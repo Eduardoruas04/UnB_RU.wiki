@@ -63,141 +63,100 @@ Nesta primeira etapa, serão realizadas as seguintes atividades:
 
 ---
 
+
+
 ## 3. Funcionalidades selecionadas — Sprint 1
 
-Nesta Sprint foram especificadas cinco funcionalidades
-do sistema UnB RU, utilizando BDD e Cucumber.
+Nesta Sprint foram especificadas seis funcionalidades
+do sistema UnB RU, sendo cinco funcionalidades
+principais (MVP) e uma funcionalidade bônus.
 
-| Issue | Funcionalidade | Arquivo |
+Os cenários de aceitação utilizam BDD, Gherkin
+e Cucumber.
+
+### 3.1. Resumo das funcionalidades
+
+| Issue | Funcionalidade | Categoria |
 | :---: | :--- | :--- |
-| #1 | Cadastro de usuário | cadastro_de_usuario.feature |
-| #2 | Recarga de saldo | recarga_de_saldo.feature |
-| #4 | Autenticação do funcionário | autenticacao_do_funcionario.feature |
-| #6 | Validação de entrada | validacao_de_entrada.feature |
-| #8 | Gestão de restaurantes e catracas | gestao_de_restaurantes_e_catracas.feature |
+| #1 | Cadastro de usuário | MVP |
+| #2 | Recarga de saldo | MVP |
+| #4 | Autenticação do funcionário | MVP |
+| #6 | Validação de entrada | MVP |
+| #8 | Gestão de restaurantes e catracas | MVP |
+| #15 | Notificação de Sorteio FastPass | Bônus |
 
-### 3.1. Cadastro de usuário — Issue #1
+### 3.2. Issue #15 — Notificação de Sorteio FastPass
 
-Permitir que estudantes criem uma conta utilizando
-sua matrícula.
+**História de usuário:**
 
-**Regras especificadas nos cenários:**
+Como estudante, quero ser notificado se ganhei
+ou não o FastPass uma hora antes do turno, para
+que eu possa planejar meu horário de ida ao RU.
 
-- Matrícula com 9 dígitos numéricos.
-- Matrícula única no sistema.
-- Nome obrigatório.
-- Senha com no mínimo 8 caracteres.
-- Rejeição de matrículas inválidas ou duplicadas.
+**Objetivo:**
 
-**Testes:** cadastro válido, matrícula inválida,
-matrícula duplicada e senha curta.
+Informar antecipadamente o resultado do sorteio
+FastPass, permitindo que o estudante organize
+seu deslocamento ao Restaurante Universitário.
 
-### 3.2. Recarga de saldo — Issue #2
+**Regras de negócio:**
 
-Permitir que estudantes adicionem créditos
-por PIX ou cartão de crédito.
+- O estudante deve ser informado se foi sorteado.
+- O estudante também deve ser informado caso
+  não tenha sido sorteado.
+- A notificação deve ocorrer uma hora antes
+  do início do turno.
 
-**Regras especificadas nos cenários:**
+**Regras adicionais propostas para validação:**
 
-- Valor mínimo de R$ 5,00.
-- Valor máximo de R$ 200,00.
-- Aceitar PIX e cartão de crédito.
-- Não creditar pagamentos recusados ou expirados.
-- Atualizar o saldo após confirmação do pagamento.
+- Apenas estudantes inscritos recebem notificações.
+- Cada estudante recebe uma notificação por sorteio.
+- O estudante sorteado recebe o horário do FastPass.
+- Notificações não devem ser enviadas antecipadamente.
+- O sistema deve evitar notificações duplicadas.
 
-**Testes:** recargas válidas, valores inválidos,
-ausência de forma de pagamento, cartão recusado
-e PIX expirado.
+**Arquivo de especificação:**
 
-### 3.3. Autenticação do funcionário — Issue #4
+`features/notificacao_de_sorteio.feature`
 
-Permitir login seguro na aplicação de controle.
+**Cenários BDD propostos:**
 
-**Regras especificadas nos cenários:**
+1. Estudante sorteado recebe notificação (feliz).
+2. Estudante não sorteado recebe notificação (feliz).
+3. Notificação antes do horário programado (triste).
+4. Estudante não inscrito no sorteio (triste).
+5. Tentativa de envio de notificação duplicada (triste).
 
-- Autenticação por matrícula funcional e senha.
-- Rejeição de credenciais inválidas.
-- Validação de campos obrigatórios.
-- Restrição de acesso sem autenticação.
+**Situação:**
 
-**Testes:** login válido, senha incorreta,
-matrícula inexistente, campos vazios e tentativa
-de acesso sem autenticação.
+Especificação BDD elaborada, pendente de confirmação
+de integração à branch `sprint-1` e de validação
+das regras adicionais pelo grupo.
 
-### 3.4. Validação de entrada — Issue #6
-
-Permitir a entrada de estudantes mediante
-identificação, verificação do saldo e comunicação
-com a catraca.
-
-**Regras especificadas nos cenários:**
-
-- Verificar se o aluno está cadastrado.
-- Exigir saldo suficiente para a refeição.
-- Enviar comando de liberação à catraca.
-- Debitar somente após confirmação da passagem.
-- Não debitar quando a passagem não ocorrer.
-
-**Observação:** os testes utilizam R$ 5,00 como
-preço ilustrativo da refeição.
-
-**Testes:** entrada válida, saldo exatamente
-suficiente, saldo insuficiente, identificação
-desconhecida e ausência de passagem.
-
-### 3.5. Gestão de restaurantes e catracas — Issue #8
-
-Permitir ao administrador gerenciar os
-restaurantes e suas respectivas catracas.
-
-**Regras especificadas nos cenários:**
-
-- Cadastrar, editar e remover restaurantes.
-- Impedir nomes de restaurantes duplicados.
-- Cadastrar, editar e remover catracas.
-- Exigir vínculo entre catraca e restaurante.
-- Impedir identificadores de catracas duplicados.
-- Restringir a gestão a administradores.
-- Disponibilizar catracas cadastradas na
-  aplicação de controle.
-
-**Testes:** operações de cadastro, edição,
-remoção, validação de dados, associação
-com restaurantes e controle de acesso.
-
-### 3.6. Validação das regras
-
-Os arquivos `.feature` indicam expressamente que
-algumas regras foram assumidas durante a elaboração
-dos testes BDD.
-
-Essas regras deverão ser discutidas e aprovadas
-pelo grupo antes da implementação definitiva.
-
----
 
 ## 4. Distribuição de responsabilidades
 
 | Issue | Funcionalidade | Responsável | Story Points |
 | :---: | :--- | :--- | :---: |
-| #1 | Cadastro de usuário | Eduardo de Brito Ruas | A estimar |
+| #1 | Cadastro de usuário | Eduardo de Brito ruas | A estimar |
 | #2 | Recarga de saldo | A definir | A estimar |
 | #4 | Autenticação do funcionário | A definir | A estimar |
 | #6 | Validação de entrada | A definir | A estimar |
 | #8 | Gestão de restaurantes e catracas | A definir | A estimar |
+| #15 | Notificação FastPass (bônus) | Eduardo de Brito ruas  | A estimar |
 
-As demais funcionalidades permanecem no backlog,
-salvo nova definição da equipe.
+**Total:** 6 funcionalidades selecionadas,
+sendo 5 principais e 1 bônus.
 
----
+
 
 ## 5. Especificação dos testes BDD
 
-### 5.1. Tecnologia utilizada
+### 5.1. Tecnologias utilizadas
 
-As especificações foram elaboradas em arquivos
-`.feature`, utilizando Gherkin em português,
-para uso com Cucumber.
+- BDD — Behavior-Driven Development.
+- Cucumber — ferramenta de testes de aceitação.
+- Gherkin — linguagem de especificação dos cenários.
 
 ### 5.2. Organização dos arquivos
 
@@ -206,6 +165,7 @@ features/
 ├── autenticacao_do_funcionario.feature
 ├── cadastro_de_usuario.feature
 ├── gestao_de_restaurantes_e_catracas.feature
+├── notificacao_de_sorteio.feature
 ├── recarga_de_saldo.feature
 └── validacao_de_entrada.feature
 ```
@@ -219,10 +179,18 @@ features/
 | #4 | 5 |
 | #6 | 5 |
 | #8 | 12 |
-| **Total** | **40** |
+| #15 (bônus) | 5 |
+| **Total** | **45** |
 
+Os 40 casos referentes às cinco funcionalidades
+principais foram identificados nos arquivos
+do repositório.
 
--- 
+Os cinco casos da Issue #15 foram especificados
+separadamente e devem ser adicionados ao GitHub.
+
+A existência dos cenários não significa que os
+testes automatizados foram executados ou aprovados.
 
 ## 6. Padrão de commits
 
