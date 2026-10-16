@@ -4,9 +4,9 @@
 
 **Responsabilidades:** #6 — Validação de Entrada; #10 — Cardápio da refeição atual.
 
-**Branch:** `codex/luiz-validacao-cardapio`, baseada em `sprint-1`.
+**Branch:** `feat/bdd-validacao-entrada-e-cardapio`, baseada em `sprint-1`.
 
-**Pull Request:** [#3 — validação de entrada e cardápio atual](https://github.com/Eduardoruas04/UnB_RU/pull/3), aberto para revisão em `sprint-1`.
+**Pull Request:** [#4 — validação de entrada e cardápio atual](https://github.com/Eduardoruas04/UnB_RU/pull/4), aberto para revisão em `sprint-1`.
 
 ## Escopo da entrega
 
@@ -14,7 +14,7 @@ Especificação dos cenários de aceitação em Gherkin para a primeira etapa da
 
 ## #6 — Validação de Entrada (MVP)
 
-[História de usuário](https://github.com/neatzzy/UnB_RU/issues/6) · [Arquivo da contribuição](https://github.com/Eduardoruas04/UnB_RU/blob/codex/luiz-validacao-cardapio/features/validacao_de_entrada.feature)
+[História de usuário](https://github.com/neatzzy/UnB_RU/issues/6) · [Arquivo da contribuição](https://github.com/Eduardoruas04/UnB_RU/blob/feat/bdd-validacao-entrada-e-cardapio/features/validacao_de_entrada.feature)
 
 - Ler a identificação e verificar se o estudante possui saldo suficiente.
 - Enviar o comando de liberação quando o saldo for suficiente, inclusive se for igual ao preço.
@@ -28,7 +28,7 @@ O preço de R$ 5,00 é um dado ilustrativo dos cenários, sem definir o preço o
 
 ## #10 — Cardápio da refeição atual (extra)
 
-[História de usuário](https://github.com/neatzzy/UnB_RU/issues/10) · [Arquivo da contribuição](https://github.com/Eduardoruas04/UnB_RU/blob/codex/luiz-validacao-cardapio/features/cardapio_da_refeicao_atual.feature)
+[História de usuário](https://github.com/neatzzy/UnB_RU/issues/10) · [Arquivo da contribuição](https://github.com/Eduardoruas04/UnB_RU/blob/feat/bdd-validacao-entrada-e-cardapio/features/cardapio_da_refeicao_atual.feature)
 
 - Mostrar o cardápio do dia e da refeição em atendimento.
 - Incluir as opções padrão, ovolactovegetariana e vegetariana estrita.
