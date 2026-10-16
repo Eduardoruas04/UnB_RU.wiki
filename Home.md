@@ -15,7 +15,7 @@
 
 | Nome | Matrícula | Responsabilidade |
 | :--- | :---: | :--- |
-| Eduardo de Brito Ruas | 222023535 | A definir |
+| Eduardo de Brito Ruas | 222023535 | issue #1 e #15 |
 | Pablo Trajano Batista Silva | 202017020 | A definir |
 | Victor Rodrigues Malta | 222014124 | A definir |
 | Hagatta Amorim Reis |211055479 | A definir |
