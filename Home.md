@@ -17,7 +17,7 @@
 | :--- | :---: | :--- |
 | Eduardo de Brito Ruas | 222023535 |  #1-Cadastro de Usuário e #15-Notificação de Sorteio FastPass (Bônus) |
 | Pablo Trajano Batista Silva | 202017020 | #2-Recarga de Saldo e #11-Exportação em PDF do histórico do estudante  |
-| Victor Rodrigues Malta |  | #7-Histórico local de catracas e #8-Gestão de Restaurantes e Catracas |
+| Victor Rodrigues Malta | 222014124 | #7-Histórico local de catracas e #8-Gestão de Restaurantes e Catracas |
 | Hagatta Amorim Reis |211055479 |issue #4 Autenticação de Funcionário e Issue Bônus-Avaliação da Refeição |
 | Luiz Felipe Bessa | 231011687 | #6 Validação de Entrada e #10 Cardápio da refeição atual |
 
