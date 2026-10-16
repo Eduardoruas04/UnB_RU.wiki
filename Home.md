@@ -15,10 +15,10 @@
 
 | Nome | Matrícula | Responsabilidade |
 | :--- | :---: | :--- |
-| Eduardo de Brito Ruas | 222023535 | issue #1 e #15 |
-| Pablo Trajano Batista Silva | 202017020 | A definir |
-| Victor Rodrigues Malta | 222014124 | A definir |
-| Hagatta Amorim Reis |211055479 | A definir |
+| Eduardo de Brito Ruas | 222023535 |  #1-Cadastro de Usuário e #15-Notificação de Sorteio FastPass (Bônus) |
+| Pablo Trajano Batista Silva | 202017020 | #2-Recarga de Saldo e #11-Exportação em PDF do histórico do estudante  |
+| Victor Rodrigues Malta |  | #7-Histórico local de catracas e #8-Gestão de Restaurantes e Catracas |
+| Hagatta Amorim Reis |211055479 |issue #4 Autenticação de Funcionário e Issue Bônus-Avaliação da Refeição |
 | Luiz Felipe Bessa | 231011687 | #6 Validação de Entrada e #10 Cardápio da refeição atual |
 
 ### 1.2. Papéis Scrum
@@ -82,9 +82,12 @@ e Cucumber.
 | #2 | Recarga de saldo | MVP |
 | #4 | Autenticação do funcionário | MVP |
 | #6 | Validação de entrada | MVP |
+| #7 | Histórico local da catraca
 | #8 | Gestão de restaurantes e catracas | MVP |
+| #10 | Cardápio da refeição atual 
+| #11 | Exportação em PDF do histórico do estudante
 | #15 | Notificação de Sorteio FastPass | Bônus |
-
+| Bônus | Avaliação da Refeição
 
 ### 3.1. Cadastro de usuário — Issue #1
 
