@@ -18,7 +18,7 @@
 | Eduardo de Brito Ruas | 222023535 | A definir |
 | Pablo Trajano Batista Silva | 202017020 | A definir |
 | Victor Rodrigues Malta | 222014124 | A definir |
-| Integrante 4 | A preencher | A definir |
+| Hagatta Amorim Reis |211055479 | A definir |
 | Luiz Felipe Bessa | 231011687 | #6 Validação de Entrada e #10 Cardápio da refeição atual |
 
 ### 1.2. Papéis Scrum
