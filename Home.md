@@ -76,18 +76,18 @@ e Cucumber.
 
 ### 3.1. Resumo das funcionalidades
 
-| Issue | Funcionalidade | Categoria |
-| :---: | :--- | :--- |
-| #1 | Cadastro de usuário | MVP |
-| #2 | Recarga de saldo | MVP |
-| #4 | Autenticação do funcionário | MVP |
-| #6 | Validação de entrada | MVP |
-| #7 | Histórico local da catraca
-| #8 | Gestão de restaurantes e catracas | MVP |
-| #10 | Cardápio da refeição atual 
-| #11 | Exportação em PDF do histórico do estudante
-| #15 | Notificação de Sorteio FastPass | Bônus |
-| Bônus | Avaliação da Refeição
+| Issue | Funcionalidade | Categoria | Responsável |
+| :---: | :--- | :--- | :--- |
+| #1 | Cadastro de usuário | MVP | Eduardo |
+| #2 | Recarga de saldo | MVP | Pablo |
+| #4 | Autenticação do funcionário | MVP | Hagatta |
+| #6 | Validação de entrada | MVP | Luiz |
+| #7 | Histórico local da catraca | Bônus | Victor |
+| #8 | Gestão de restaurantes e catracas | MVP | Victor |
+| #10 | Cardápio da refeição atual | Bônus | Luiz |
+| #11 | Exportação em PDF do histórico do estudante | Bônus | Pablo |
+| #15 | Notificação de Sorteio FastPass | Bônus | Eduardo |
+| Bônus | Avaliação da Refeição | Bônus | Hagatta |
 
 ### 3.1. Cadastro de usuário — Issue #1
 
