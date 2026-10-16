@@ -19,7 +19,7 @@
 | Pablo Trajano Batista Silva | 202017020 | A definir |
 | Victor Rodrigues Malta | 222014124 | A definir |
 | Integrante 4 | A preencher | A definir |
-| Integrante 5 | A preencher | A definir |
+| Luiz Felipe Bessa | 231011687 | #6 Validação de Entrada e #10 Cardápio da refeição atual |
 
 ### 1.2. Papéis Scrum
 
@@ -231,12 +231,14 @@ das regras adicionais pelo grupo.
 | #1 | Cadastro de usuário | Eduardo de Brito ruas | A estimar |
 | #2 | Recarga de saldo | A definir | A estimar |
 | #4 | Autenticação do funcionário | A definir | A estimar |
-| #6 | Validação de entrada | A definir | A estimar |
+| #6 | Validação de entrada | Luiz Felipe Bessa | 3 (proposta) |
 | #8 | Gestão de restaurantes e catracas | A definir | A estimar |
 | #15 | Notificação FastPass (bônus) | Eduardo de Brito ruas  | A estimar |
 
 **Total:** 6 funcionalidades selecionadas,
 sendo 5 principais e 1 bônus.
+
+**Contribuição de Luiz:** [especificações e estimativas das histórias #6 e #10](Luiz-Bessa-Sprint-1). A #10 é uma funcionalidade extra; seus detalhes estão na página individual enquanto a relação geral da Sprint é atualizada pelo grupo.
 
 
 
