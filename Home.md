@@ -228,12 +228,12 @@ das regras adicionais pelo grupo.
 
 | Issue | Funcionalidade | Responsável | Story Points |
 | :---: | :--- | :--- | :---: |
-| #1 | Cadastro de usuário | Eduardo de Brito ruas | A estimar |
+| #1 | Cadastro de usuário | Eduardo de Brito ruas | 3 (proposta)  |
 | #2 | Recarga de saldo | A definir | A estimar |
 | #4 | Autenticação do funcionário | A definir | A estimar |
 | #6 | Validação de entrada | Luiz Felipe Bessa | 3 (proposta) |
 | #8 | Gestão de restaurantes e catracas | A definir | A estimar |
-| #15 | Notificação FastPass (bônus) | Eduardo de Brito ruas  | A estimar |
+| #15 | Notificação FastPass (bônus) | Eduardo de Brito ruas  | 3 (proposta)  |
 
 **Total:** 6 funcionalidades selecionadas,
 sendo 5 principais e 1 bônus.
