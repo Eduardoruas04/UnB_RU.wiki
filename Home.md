@@ -434,33 +434,6 @@ também deverão ser registrados.
 
 ---
 
-## 10. Entrega da Sprint 1
-
-### 10.1. Checklist
-
-- [ ] Histórias de usuário analisadas.
-- [ ] Fork criado no GitHub.
-- [ ] Integrantes e monitores adicionados.
-- [ ] Papéis Scrum definidos.
-- [ ] Responsabilidades distribuídas.
-- [ ] Story Points estimados.
-- [ ] Cenários BDD especificados.
-- [ ] Cenários felizes e tristes incluídos.
-- [ ] Commits padronizados.
-- [ ] Pull Requests revisados.
-- [ ] Wiki atualizada.
-- [ ] Tag de Release criada.
-- [ ] Pull Request final aberto.
-
-### 10.2. Prazo
-
-**Primeira etapa:** 16/10/2026.
-
-A primeira etapa corresponde a 50% da nota
-da primeira entrega.
-
----
-
 ## 11. Referências
 
 - [Repositório UnB RU](https://github.com/neatzzy/UnB_RU)
