@@ -23,9 +23,9 @@
 
 ### 1.2. Papéis Scrum
 
-**Scrum Master:** A definir
+**Scrum Master:** Pablo Trajano Batista Silva
 
-**Product Owner:** A definir
+**Product Owner:** Eduardo de Brito Ruas 
 
 ### 1.3. Organização da equipe
 
