@@ -231,17 +231,22 @@ das regras adicionais pelo grupo.
 
 | Issue | Funcionalidade | Responsável | Story Points |
 | :---: | :--- | :--- | :---: |
-| #1 | Cadastro de usuário | Eduardo de Brito ruas | 3 (proposta)  |
-| #2 | Recarga de saldo | A definir | A estimar |
-| #4 | Autenticação do funcionário | A definir | A estimar |
+| #1 | Cadastro de usuário | Eduardo de Brito Ruas | 3 (proposta)  |
+| #2 | Recarga de saldo | Pablo Trajano Batista Silva | 5 (proposta) |
+| #4 | Autenticação do funcionário | Hagatta Amorim Reis | 3 (proposta) |
 | #6 | Validação de entrada | Luiz Felipe Bessa | 3 (proposta) |
-| #8 | Gestão de restaurantes e catracas | A definir | A estimar |
-| #15 | Notificação FastPass (bônus) | Eduardo de Brito ruas  | 3 (proposta)  |
-
-**Total:** 6 funcionalidades selecionadas,
-sendo 5 principais e 1 bônus.
-
-**Contribuição de Luiz:** [especificações e estimativas das histórias #6 e #10](Luiz-Bessa-Sprint-1). A #10 é uma funcionalidade extra; seus detalhes estão na página individual enquanto a relação geral da Sprint é atualizada pelo grupo.
+| #7 | Histórico local da catraca (bônus) | Victor Rodrigues Malta | 3 (proposta) |
+| #8 | Gestão de restaurantes e catracas | Victor Rodrigues Malta | 5 (proposta) |
+| #10 | Cardápio da refeição atual (bônus) | Luiz Felipe Bessa | A estimar |
+| #11 | Exportação em PDF do histórico (bônus) | Pablo Trajano Batista Silva | A estimar |
+| #15 | Notificação FastPass (bônus) | Eduardo de Brito Ruas  | 3 (proposta)  |
+| Bônus | Avaliação da Refeição (bônus) | Hagatta Amorim Reis | A estimar |
+ 
+**Total:** 10 funcionalidades selecionadas,
+sendo 5 principais e 5 bônus.
+ 
+Os Story Points marcados como "proposta" devem ser
+confirmados pelo grupo.
 
 
 
