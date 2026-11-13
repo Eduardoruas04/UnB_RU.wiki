@@ -18,16 +18,15 @@ Bem-vindo à Wiki oficial do projeto **UnB RU**, desenvolvido pelo **Grupo 11** 
 
 ## Navegação Rápida pelas Sprints
 
-### [Sprint 1 — Planejamento BDD](Sprint-1-%E2%80%94-Planejamento-e-BDD)
+### [Sprint 1 — Planejamento BDD](Sprint-1-‐-Planejamento-BDD)
 * Especificação dos cenários BDD com Cucumber, regras de negócio iniciais e modelagem do Diagrama Entidade-Relacionamento (ER).
 
-### [Sprint 2 — Visão Geral da implementação](Sprint-2-%E2%80%94-Vis%C3%A3o-Geral)
+### [Sprint 2 — Visão Geral da Implementação](Sprint-2-—-Visão-geral-da-Implementação)
 * **Quadro Kanban Oficial:** [GitHub Projects — Sprint 2](https://github.com/users/pablotrajano/projects/1/views/1)
 * **Status:** 100% Implementado (107 cenários Cucumber verdes, 98 specs RSpec verdes).
 * **Documentações Individuais:**
-
-  * [[Sprint 2 — Eduardo de Brito Ruas]]
-  * [[Sprint 2 — Pablo Trajano]]
+  * [Sprint 2 — Eduardo de Brito Ruas](Sprint-2-—-Eduardo-de-Brito-Ruas)
+  * [Sprint 2 — Pablo Trajano](Sprint-2-—-Pablo-Trajano)
 
 ---
 
