@@ -1,3 +1,5 @@
+> 📋 **Quadro Kanban Oficial da Sprint 2:** [Acessar GitHub Projects (Kanban Board)](https://github.com/users/pablotrajano/projects/1/views/1)
+
 **Matrícula:** 202017020  
 **Papel no Grupo:** Scrum Master / Desenvolvedor Full-Stack  
 **Responsabilidades na Sprint 2:** 
