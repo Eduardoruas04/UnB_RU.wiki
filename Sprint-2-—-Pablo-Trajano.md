@@ -1,5 +1,3 @@
-# Sprint 2 — Pablo Trajano Batista Silva
-
 **Matrícula:** 202017020  
 **Papel no Grupo:** Scrum Master / Desenvolvedor Full-Stack  
 **Responsabilidades na Sprint 2:** 
