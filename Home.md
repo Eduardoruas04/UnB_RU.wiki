@@ -27,10 +27,7 @@ Bem-vindo à Wiki oficial do projeto **UnB RU**, desenvolvido pelo **Grupo 11** 
 * **Documentações Individuais:**
 
   * [[Sprint 2 — Eduardo de Brito Ruas]]
-  * [[Sprint 2 — Hagatta Amorim Reis]]
-  * [[Sprint 2 — Luiz Felipe Bessa]]
   * [[Sprint 2 — Pablo Trajano Batista Silva]]
-  * [[Sprint 2 — Victor Rodrigues Malta]]
 
 ---
 
