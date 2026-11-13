@@ -25,6 +25,7 @@ Bem-vindo à Wiki oficial do projeto **UnB RU**, desenvolvido pelo **Grupo 11** 
 * **Quadro Kanban Oficial:** [GitHub Projects — Sprint 2](https://github.com/users/pablotrajano/projects/1/views/1)
 * **Status:** 100% Implementado (107 cenários Cucumber verdes, 98 specs RSpec verdes).
 * **Documentações Individuais:**
+
   * [[Sprint 2 — Eduardo de Brito Ruas]]
   * [[Sprint 2 — Hagatta Amorim Reis]]
   * [[Sprint 2 — Luiz Felipe Bessa]]
