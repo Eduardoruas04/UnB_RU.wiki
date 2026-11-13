@@ -2,7 +2,7 @@
 
 ---
 
-### [Sprint 1 - Planejamento BDD](Sprint-1-‐-Planejamento-BDD)
+### [Sprint 1 — Planejamento BDD](Sprint-1-‐-Planejamento-BDD)
 
 ---
 
