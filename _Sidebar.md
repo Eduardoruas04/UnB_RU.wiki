@@ -9,4 +9,4 @@
 ### [Sprint 2 — Visão geral da Implementação](Sprint-2-—-Visão-geral-da-Implementação)
 * [Sprint 2 — Eduardo de Brito Ruas](Sprint-2-—-Eduardo-de-Brito-Ruas)
 * [Sprint 2 — Pablo Trajano](Sprint-2-—-Pablo-Trajano)
-* [Sprint 2 — Victor Rodrigues Malta](Sprint-2-—-Victor Rodrigues Malta)
+* [Sprint 2 — Victor Rodrigues Malta](Sprint-2-—-Victor-Rodrigues-Malta)
