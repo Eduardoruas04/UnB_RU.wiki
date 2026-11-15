@@ -17,10 +17,10 @@ O progresso da sprint foi acompanhado em tempo real no GitHub Projects:
 | **#1** | MVP | Cadastro de Usuário | Eduardo Ruas | [[Sprint 2 — Eduardo de Brito Ruas]] |
 | **#2** | MVP | Recarga de Saldo de Refeições | Pablo Trajano | [[Sprint 2 — Pablo Trajano]] |
 | **#4** | MVP | Autenticação do Funcionário | Hagatta Reis | [[Sprint 2 — Hagatta Reis]] | 
-| **#6** | MVP | Validação de Entrada na Catraca | Luiz Bessa | |
+| **#6** | MVP | Validação de Entrada na Catraca | Luiz Bessa | [[Sprint 2 — Luiz Felipe Bessa]] |
 | **#8** | MVP | Gestão de Restaurantes e Catracas | Victor Malta |[[Sprint 2 — Victor Rodrigues Malta]]  |
 | **#7** | Bônus | Histórico Local da Catraca | Victor Malta |[[Sprint 2 — Victor Rodrigues Malta]]  |
-| **#10** | Bônus | Cardápio da Refeição Atual | Luiz Bessa |  |
+| **#10** | Bônus | Cardápio da Refeição Atual | Luiz Bessa | [[Sprint 2 — Luiz Felipe Bessa]] |
 | **#11** | Bônus | Extrato e Exportação em PDF | Pablo Trajano | [[Sprint 2 — Pablo Trajano]] |
 | **#15** | Bônus | Notificação de Sorteio FastPass | Eduardo Ruas | [[Sprint 2 — Eduardo de Brito Ruas]] |
 | **Bônus**| Bônus | Avaliação da Refeição | Hagatta Reis |[[Sprint 2 — Hagatta Reis]] | 
