@@ -1,7 +1,7 @@
 > 📋 **Quadro Kanban Oficial da Sprint 2:** [Acessar GitHub Projects (Kanban Board)](________)
 
-**Matrícula:** ________
-**Papel no Grupo:** ________ / Desenvolvedor Full-Stack
+**Matrícula:** 222014124
+**Papel no Grupo:** Desenvolvedor Full-Stack
 **Responsabilidades na Sprint 2:**
 - **Issue #8 (MVP):** Gestão de Restaurantes e Catracas
 - **Issue #7 (Extra):** Histórico Local da Catraca
@@ -83,7 +83,7 @@ Tela em `/catraca/historico` (link "Histórico Local Catraca (#7)" da Central de
 
 ## 6. Pipeline de Integração Contínua
 
-Verificações do GitHub Actions no Pull Request: `lint` (RuboCop), `scan_ruby` (Brakeman) e `scan_js`. ([Execução do CI](________))
+Verificações do GitHub Actions no Pull Request: `lint` (RuboCop), `scan_ruby` (Brakeman) e `scan_js`.
 
 ## 7. Registro de Uso de Inteligência Artificial
 
