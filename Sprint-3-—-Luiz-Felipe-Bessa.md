@@ -150,4 +150,4 @@ bundle exec rdoc -C --all app/controllers/catraca_operacao_controller.rb app/con
 
 ## 6. Uso de IA
 
-Utilizei o Claude (Anthropic), via Claude Code, como assistente nesta sprint.
+Utilizei o Claude (Anthropic), via Claude Code, como assistente nesta sprint. Ele instalou e configurou as ferramentas de métricas, incluindo a adaptação necessária para o Saikuro rodar no Ruby 3.3, e mediu os valores de antes e depois.
