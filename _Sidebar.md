@@ -17,3 +17,4 @@
 ### Sprint 3 — Refatoração e Documentação
 * [Sprint 3 — Luiz Felipe Bessa](Sprint-3-—-Luiz-Felipe-Bessa)
 * [Sprint 3 — Eduardo de Brito Ruas](Sprint-3-—-Eduardo-de-Brito-Ruas)
+* [Sprint 3 - Victor Rodrigues Malta](Sprint 3-—-Victor-Rodrigues-Malta)
