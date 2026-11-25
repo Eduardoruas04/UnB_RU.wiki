@@ -10,7 +10,7 @@
 
 | Item | Branch | Pull Request | Status |
 | :--- | :--- | :---: | :--- |
-| Refatoração, testes e RDoc das issues #6 e #10 | `refactor/issue-06-catraca-luiz` | ⚠️ A PREENCHER | Aguardando revisão |
+| Refatoração, testes e RDoc das issues #6 e #10 | `refactor/issue-06-catraca-luiz` | [#15](https://github.com/Eduardoruas04/UnB_RU/pull/15) | Aguardando revisão |
 
 Arquivos analisados (código implementado por mim na Sprint 2):
 
@@ -19,7 +19,7 @@ Arquivos analisados (código implementado por mim na Sprint 2):
 | **#6** | `app/controllers/catraca_operacao_controller.rb`, `app/models/acesso.rb`, `app/models/turno.rb` |
 | **#10** | `app/controllers/cardapios_controller.rb`, `app/models/item_cardapio.rb` |
 
-As medições de "antes" foram feitas no commit `4d211da` da branch `sprint-2`; as de "depois", na branch `refactor/issue-06-catraca-luiz`.
+As medições de "antes" foram feitas no commit `4d211da` da branch `sprint-2`; as de "depois", na branch `refactor/issue-06-catraca-luiz`, que parte da `sprint-3`.
 
 ## 2. O que foi refatorado
 
