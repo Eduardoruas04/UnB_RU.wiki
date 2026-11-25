@@ -11,3 +11,8 @@
 * [Sprint 2 — Pablo Trajano](Sprint-2-—-Pablo-Trajano)
 * [Sprint 2 — Luiz Felipe Bessa](Sprint-2-—-Luiz-Felipe-Bessa)
 * [Sprint 2 — Victor Rodrigues Malta](Sprint-2-—-Victor-Rodrigues-Malta)
+
+---
+
+### Sprint 3 — Refatoração e Documentação
+* [Sprint 3 — Luiz Felipe Bessa](Sprint-3-—-Luiz-Felipe-Bessa)
