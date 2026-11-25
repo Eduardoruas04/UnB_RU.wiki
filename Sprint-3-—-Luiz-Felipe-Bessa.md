@@ -150,4 +150,4 @@ bundle exec rdoc -C --all app/controllers/catraca_operacao_controller.rb app/con
 
 ## 6. Uso de IA
 
-⚠️ A PREENCHER
+Utilizei o Claude (Anthropic), via Claude Code, como assistente nesta sprint.
