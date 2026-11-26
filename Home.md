@@ -18,16 +18,26 @@ Bem-vindo à Wiki oficial do projeto **UnB RU**, desenvolvido pelo **Grupo 11** 
 
 ## Navegação Rápida pelas Sprints
 
-### [Sprint 1 — Planejamento BDD](Sprint-1-‐-Planejamento-BDD)
+### [Sprint 1 - Planejamento BDD](Sprint-1-‐-Planejamento-BDD)
 * Especificação dos cenários BDD com Cucumber, regras de negócio iniciais e modelagem do Diagrama Entidade-Relacionamento (ER).
 
-### [Sprint 2 — Visão Geral da Implementação](Sprint-2-—-Visão-geral-da-Implementação)
-* **Quadro Kanban Oficial:** [GitHub Projects — Sprint 2](https://github.com/users/pablotrajano/projects/1/views/1)
+### [Sprint 2 - Visão Geral da Implementação](Sprint-2-—-Visão-geral-da-Implementação)
+* **Quadro Kanban Oficial:** [GitHub Projects - Sprint 2](https://github.com/users/pablotrajano/projects/1/views/1)
 * **Status:** 100% Implementado (107 cenários Cucumber verdes, 98 specs RSpec verdes).
 * **Documentações Individuais:**
-  * [Sprint 2 — Eduardo de Brito Ruas](Sprint-2-—-Eduardo-de-Brito-Ruas)
-  * [Sprint 2 — Pablo Trajano](Sprint-2-—-Pablo-Trajano)
-  * [Sprint 2 — Luiz Felipe Bessa](Sprint-2-—-Luiz-Felipe-Bessa)
+  * [Sprint 2 - Eduardo de Brito Ruas](Sprint-2-—-Eduardo-de-Brito-Ruas)
+  * [Sprint 2 - Hagatta Reis](Sprint-2-—-Hagatta-Reis)
+  * [Sprint 2 - Luiz Felipe Bessa](Sprint-2-—-Luiz-Felipe-Bessa)
+  * [Sprint 2 - Pablo Trajano](Sprint-2-—-Pablo-Trajano)
+  * [Sprint 2 - Victor Rodrigues Malta](Sprint-2-—-Victor-Rodrigues-Malta)
+
+### Sprint 3 - Refatoração, Testes (> 90%) e Documentação RDoc
+* **Foco:** ABC Score < 20 (`RubyCritic`), Cobertura RSpec > 90% (`SimpleCov`), Happy/Sad Path com `.feature` intactas (`Cucumber`) e Documentação Técnica (`RDoc`).
+* **Documentações Individuais:**
+  * [Sprint 3 - Eduardo de Brito Ruas](Sprint-3-—-Eduardo-de-Brito-Ruas)
+  * [Sprint 3 - Luiz Felipe Bessa](Sprint-3-—-Luiz-Felipe-Bessa)
+  * [Sprint 3 - Pablo Trajano](Sprint-3-—-Pablo-Trajano)
+  * [Sprint 3 - Victor Rodrigues Malta](Sprint-3-—-Victor-Rodrigues-Malta)
 
 ---
 
@@ -36,5 +46,6 @@ Bem-vindo à Wiki oficial do projeto **UnB RU**, desenvolvido pelo **Grupo 11** 
 * **Linguagem:** Ruby 3.3
 * **Banco de Dados:** SQLite3 (3FN com 13 tabelas relacionais)
 * **Testes Automatizados:** Cucumber (BDD) e RSpec (TDD/Integration)
+* **Qualidade e Documentação:** RubyCritic, SimpleCov, RDoc e RuboCop
 * **Geração de Relatórios:** Prawn PDF
 * **Interface:** Responsiva em Tailwind/CSS inspirada nos protótipos Figma US03 e US04
