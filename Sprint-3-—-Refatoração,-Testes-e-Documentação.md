@@ -1,4 +1,4 @@
-# Sprint 3 - Visão Geral (Refatoração, Testes e Documentação)
+# Sprint 3 - Visão Geral
 
 Nesta Sprint, o **Grupo 11** executou a refatoração orientada a métricas, a ampliação da suíte de testes unitários e de requisição (`RSpec` + `SimpleCov`), a preservação integral dos cenários BDD (`Cucumber`) e a documentação técnica completa (`RDoc`) de todo o sistema **UnB RU**.
 
