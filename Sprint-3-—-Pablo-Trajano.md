@@ -6,7 +6,7 @@
 **Matrícula:** `202017020`  
 **Papel Scrum:** Scrum Master  
 **Escopo Técnico:** Issue #2 (MVP - Recarga de Saldo de Refeições) e Issue #11 (Bônus - Extrato Contábil e Exportação em PDF)  
-**Branch / Pull Request:** `feat/sprint-3-refatoracao-pablo` -> `sprint-3` ([PR #20](https://github.com/Eduardoruas04/UnB_RU/pull/20))  
+**Branches / Pull Requests:** `feat/sprint-3-refatoracao-pablo` -> `sprint-3` ([PR #20](https://github.com/Eduardoruas04/UnB_RU/pull/20) - Merged) e `docs/sprint-3-rdoc-base-e-warnings` -> `sprint-3` ([PR #24](https://github.com/Eduardoruas04/UnB_RU/pull/24) - Merged)  
 **Base Teórica:** Capítulo 9 do livro *Engineering Software as a Service (ESaaS)*, Edição 1.2.1  
 
 ---
@@ -64,7 +64,7 @@ Todos os métodos com pontuação ABC/Flog `>= 20` ou próxima de `20` foram ref
 | :--- | :---: | :---: | :---: | :---: |
 | `app/models/recarga.rb` | A -> **A** | 0.0 -> **0.0** | 0 -> **0** | 0.0 -> **0.0** |
 | `app/controllers/extratos_controller.rb` | A -> **A** | 39.41 -> **38.0** | 0 -> **0** | 24.5 -> **7.1** |
-| `app/controllers/recargas_controller.rb` | C -> **C** | 139.53 -> **106.88** | 32 -> **0** | 40.2 -> **9.5** |
+| `app/controllers/recargas_controller.rb` | C -> **C** | 139.53 -> **106.49** | 32 -> **0** | 40.2 -> **9.5** |
 | `app/services/extrato_service.rb` | D -> **C** | 200.17 -> **167.34** | 40 -> **0** | 89.5 -> **13.9** |
 | `app/services/extrato_pdf_generator.rb` | D -> **C** | 213.87 -> **150.77** | 0 -> **0** | 103.8 -> **13.5** |
 
@@ -87,9 +87,9 @@ Todos os métodos com pontuação ABC/Flog `>= 20` ou próxima de `20` foram ref
 | `app/services/extrato_service.rb` | 79.73% (59/74) | **100.0% (88/88)** | 41.67% (10/24) | **100.0% (24/24)** |
 | `app/services/extrato_pdf_generator.rb` | 97.98% (97/99) | **100.0% (108/108)** | 75.0% (6/8) | **100.0% (6/6)** |
 
-- **Resultado global unificado na branch (`bundle exec rspec`):** `202 examples, 0 failures, 14 pending`
-  - **Cobertura Global de Linhas:** **`100.00%`** (`703 / 703`)
-  - **Cobertura Global de Branches:** **`98.75%`** (`158 / 160`)
+- **Resultado global unificado na branch `sprint-3` (`bundle exec rspec`):** `208 examples, 0 failures` (`0 pending`, `0 warnings`)
+  - **Cobertura Global de Linhas:** **`100.00%`** (`728 / 728`)
+  - **Cobertura Global de Branches:** **`99.39%`** (`163 / 164`)
 
 ### 4.2. Cenários Happy Path e Sad Path Adicionados no RSpec
 - **`spec/models/recarga_spec.rb` (`8` exemplos):** recarga válida (Happy Path) e rejeições por `valor_centavos` zero/negativo e ausência de `quantidade_refeicoes`, `status`, `metodo_pagamento`, `usuario` ou `carteira` (Sad Paths).
@@ -103,8 +103,8 @@ Todos os métodos com pontuação ABC/Flog `>= 20` ou próxima de `20` foram ref
 ## 5. Critério 3 - Não-Regressão BDD (`Cucumber`) e Estilo (`RuboCop`)
 
 - **Cucumber (`bundle exec cucumber`):** `107 scenarios (107 passed)`, `772 steps (772 passed)` em `0m3.368s` (incluindo os `22` cenários de `features/recarga_de_saldo.feature` e os `11` cenários de `features/exportacao_pdf_historico.feature`).
-- **Integridade das features:** `git diff origin/sprint-3..HEAD -- features/` completamente vazio (zero modificações nos arquivos `.feature`).
-- **RuboCop (`bin/rubocop`):** `143 files inspected, no offenses detected`.
+- **Integridade das features:** `git diff origin/sprint-2..origin/sprint-3 -- features/` completamente vazio (zero modificações nos arquivos `.feature`).
+- **RuboCop (`bin/rubocop`):** `140 files inspected, no offenses detected`.
 
 ---
 
@@ -126,6 +126,8 @@ Todos os 5 arquivos foram documentados seguindo rigorosamente os 4 tópicos exig
 | Métodos (públicos e privados) | 25 / 74 | **74 / 74** |
 | **Total Documentado** | **32.29%** (`31 / 96`) | **100.00%** (`96 / 96`) |
 
+- **Complemento dos arquivos base (PR #24):** também foi adicionada documentação RDoc completa (nos 4 tópicos obrigatórios) em `ApplicationController`, `HomeController`, `ApplicationRecord`, `ApplicationJob`, `ApplicationMailer` e nos 4 helpers (`ApplicationHelper`, `HomeHelper`, `RecargasHelper`, `ExtratosHelper`), deixando 100% dos métodos de `app/` documentados (`73/73`).
+
 **Geração HTML validada sem erros:**
 ```bash
 bundle exec rdoc --all --output doc/app \
@@ -146,5 +148,5 @@ Conforme a política da disciplina:
   1. Planejamento do cronograma e coleta automatizada de métricas baseline (`RubyCritic`, `Flog`, `SimpleCov` e `rdoc -C`).
   2. Sugestão e execução passo a passo das refatorações (*Extract Method*, redução de duplicação e decomposição de filtros/renderização PDF), com explicação comparativa "Antes vs Depois" revisada para cada arquivo alterado.
   3. Elaboração dos casos de teste RSpec adicionais (Happy Path e Sad Path) para atingir 100% de linhas e branches.
-  4. Padronização dos comentários RDoc nos 4 tópicos obrigatórios e apoio na revisão dos Pull Requests da equipe (`#15`, `#16` e `#17`).
+  4. Padronização dos comentários RDoc nos 4 tópicos obrigatórios (incluindo o complemento dos arquivos base no PR #24) e apoio na revisão/integração dos Pull Requests da equipe (`#15` a `#26`).
 - **Estratégia de controle e validação humana:** todas as etapas foram executadas de forma incremental, com revisão e aprovação manual de cada proposta antes da edição, validação funcional manual da aplicação em execução no navegador (`localhost:3000` - recarga PIX/Cartão, filtros de extrato e download de PDF) e verificação completa das suítes RSpec, Cucumber, RubyCritic, RDoc e RuboCop.
