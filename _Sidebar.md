@@ -15,7 +15,7 @@
 
 ---
 
-### [Sprint 3 - Visão Geral](Sprint-3-—-Visão-Geral)
+### [Sprint 3 - Refatoração, Testes e Documentação](Sprint-3-—-Refatoração,-Testes-e-Documentação)
 * [Sprint 3 - Eduardo de Brito Ruas](Sprint-3-—-Eduardo-de-Brito-Ruas)
 * [Sprint 3 - Hagatta Reis](Sprint-3-—-Hagatta-Reis)
 * [Sprint 3 - Luiz Felipe Bessa](Sprint-3-—-Luiz-Felipe-Bessa)

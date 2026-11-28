@@ -31,7 +31,7 @@ Bem-vindo à Wiki oficial do projeto **UnB RU**, desenvolvido pelo **Grupo 11** 
   * [Sprint 2 - Pablo Trajano](Sprint-2-—-Pablo-Trajano)
   * [Sprint 2 - Victor Rodrigues Malta](Sprint-2-—-Victor-Rodrigues-Malta)
 
-### [Sprint 3 - Visão Geral](Sprint-3-—-Visão-Geral)
+### [Sprint 3 - Refatoração, Testes e Documentação](Sprint-3-—-Refatoração,-Testes-e-Documentação)
 * **Foco:** ABC Score < 20 (`RubyCritic` / `Flog`), Cobertura RSpec > 90% (`SimpleCov`), Happy/Sad Path com `.feature` intactas (`Cucumber`) e Documentação Técnica (`RDoc`).
 * **Status:** 107/107 cenários Cucumber verdes (`0` alterações em `.feature`), 208 specs RSpec verdes (`100.00%` de linhas e `99.39%` de branches), `0` métodos `>= 20` no Flog (`app/`), RubyCritic `93.66` e `0` ofensas no RuboCop.
 * **Documentações Individuais:**
